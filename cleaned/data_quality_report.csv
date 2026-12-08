@@ -1,0 +1,7 @@
+Dataset,Category,Records
+Campaigns,Valid dates,43
+Campaigns,Invalid dates,57
+Donations,Linked to valid campaigns,163
+Donations,Missing campaign ID,39
+Donations,Linked to invalid-date campaigns,198
+Donors,All donor records,200
