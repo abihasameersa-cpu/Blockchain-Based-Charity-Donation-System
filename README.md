@@ -130,7 +130,11 @@ The Streamlit dashboard displays:
 This project uses a local Ganache blockchain for demonstration and testing purposes. It is not connected to the Ethereum mainnet.
 
 ## Contributors
-Add the names of all group members here.
+## Contributors
+
+- Abiha Sameer
+- Kashaf Idrees
+- Umer Ziad
 
 ## License
 Academic project for educational purposes.
